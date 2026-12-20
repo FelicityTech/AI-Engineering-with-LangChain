@@ -37,3 +37,16 @@ for msg in conversation:
     content = msg.text[:200] + "..." if len(msg.text) > 200 else msg.text
     print(f"{msg.__class__.__name__}: {content}")
 
+
+# from logic import DietChatBot
+# from ui import ChatBotUI
+
+# Initialize the chatbot
+diet_chatbot = DietChatBot()
+
+# Create and launch the UI
+chatbot_ui = ChatBotUI(diet_chatbot)
+interface = chatbot_ui.create_ui()
+
+# interface.launch()
+
