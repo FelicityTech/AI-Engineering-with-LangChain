@@ -1,0 +1,12 @@
+[33m0762358[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m Add semantic search implementation without secrets
+[33m0c02495[m[33m ([m[1;31morigin/main[m[33m)[m Structural Implementation of RAG
+[33mc124285[m Passing and generate SQL from LLM
+[33m8a630d1[m Database setup in RAG
+[33mb02c4f6[m Diet Planning Assistant
+[33mc4350d0[m conversation with memory
+[33m995f9e9[m conversation with memory
+[33mbe8ecb3[m conversation define- system, human
+[33m14eaaf5[m UI for diet app
+[33m93600c6[m conversation define- system, human
+[33m6e55771[m conversation define- system, human
+[33m3e50a7c[m first app
